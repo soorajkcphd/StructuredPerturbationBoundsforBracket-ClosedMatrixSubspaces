@@ -1,0 +1,66 @@
+{
+  "python": "3.10.20",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "trials": 400,
+  "kappa": 0.7071067811865472,
+  "tau": 1.7320508075688772,
+  "radius": 0.0003543821965832143,
+  "distance_constant": 4.8989794855663575,
+  "failures": 0,
+  "inside_certified_radius": 200,
+  "groups": [
+    {
+      "factor": 0.25,
+      "trials": 100,
+      "certified": true,
+      "initial_closure_min": 7.191826163744803e-14,
+      "initial_closure_max": 0.00019530747901817775,
+      "max_final_closure": 6.363698476238142e-16,
+      "max_bound_ratio": 0.22300711195372372,
+      "iterations_min": 1,
+      "iterations_max": 3,
+      "failures": 0,
+      "max_tangent_residual": 4.383966048869243e-16
+    },
+    {
+      "factor": 0.75,
+      "trials": 100,
+      "certified": true,
+      "initial_closure_min": 2.0013186493544865e-13,
+      "initial_closure_max": 0.0005926301132422329,
+      "max_final_closure": 7.12414823819153e-16,
+      "max_bound_ratio": 0.20562574353914462,
+      "iterations_min": 1,
+      "iterations_max": 3,
+      "failures": 0,
+      "max_tangent_residual": 3.9609888516812255e-16
+    },
+    {
+      "factor": 2.0,
+      "trials": 100,
+      "certified": false,
+      "initial_closure_min": 2.3228416814824014e-11,
+      "initial_closure_max": 0.0016289087279406362,
+      "max_final_closure": 6.538499539812981e-16,
+      "max_bound_ratio": 0.18804678035683983,
+      "iterations_min": 1,
+      "iterations_max": 3,
+      "failures": 0,
+      "max_tangent_residual": 4.312503650833632e-16
+    },
+    {
+      "factor": 10.0,
+      "trials": 100,
+      "certified": false,
+      "initial_closure_min": 1.8892109771373965e-09,
+      "initial_closure_max": 0.008339011759135649,
+      "max_final_closure": 6.061156459809189e-16,
+      "max_bound_ratio": 0.18722498045781813,
+      "iterations_min": 1,
+      "iterations_max": 4,
+      "failures": 0,
+      "max_tangent_residual": 4.0544928785228407e-16
+    }
+  ]
+}

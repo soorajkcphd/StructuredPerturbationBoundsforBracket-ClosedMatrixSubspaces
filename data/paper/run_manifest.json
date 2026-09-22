@@ -1,0 +1,98 @@
+{
+  "started": "2026-09-14T01:39:39.363013+05:30",
+  "status": "completed",
+  "profile": "paper",
+  "selected_experiments": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "settings": {
+    "1": {
+      "d": 16,
+      "n": 200,
+      "trials": 20,
+      "seed_base": 42,
+      "noise_scales": [
+        0.0001,
+        0.001,
+        0.01,
+        0.1
+      ]
+    },
+    "2": {
+      "d": 8,
+      "n": 100,
+      "trials": 20,
+      "seed_base": 100,
+      "noise_scale": 0.001,
+      "gap_controls": [
+        0.1,
+        0.2,
+        0.3,
+        0.5,
+        0.7,
+        0.9,
+        1.0
+      ]
+    },
+    "3": {
+      "d": 32,
+      "trials_per_class": 50,
+      "auxiliary_seed": 7,
+      "noise_scale": 0.001,
+      "sampled_pairs": 5000
+    },
+    "4": {
+      "d": 3,
+      "trials_per_group": 25,
+      "seed_base": 20260913,
+      "factors": [
+        0.25,
+        0.75,
+        2.0,
+        10.0
+      ],
+      "kinds": [
+        "generic",
+        "normal",
+        "tangent",
+        "near_conjugate"
+      ]
+    }
+  },
+  "environment": {
+    "python": "3.10.20",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "matplotlib": "3.10.8",
+    "platform": "Linux-7.0.0-31-generic-x86_64-with-glibc2.39",
+    "backend": "NumPy/SciPy CPU float64",
+    "thread_environment": {}
+  },
+  "results": {
+    "1": {
+      "status": "completed",
+      "seconds": 101.7909883579996,
+      "measured_summary": "Grassmannian slope 1.00; relative tensor slope 2.00"
+    },
+    "2": {
+      "status": "completed",
+      "seconds": 28.74632696899789,
+      "measured_summary": "slope = +1.49"
+    },
+    "3": {
+      "status": "completed",
+      "seconds": 1751.0822699130003,
+      "measured_summary": "sample separation: mean square yes, maximum yes"
+    },
+    "4": {
+      "status": "completed",
+      "seconds": 0.20049200500216102,
+      "measured_summary": "400/400 converged; 200 inside sufficient radius"
+    }
+  },
+  "meaning": "Empirical measurements; no claim of validating unproved compatibility.",
+  "finished": "2026-09-14T02:11:01.205959+05:30"
+}

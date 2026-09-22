@@ -1,0 +1,21 @@
+{
+  "d": 32,
+  "delta_noise": 0.001,
+  "trials_per_class": 50,
+  "auxiliary_seed": 7,
+  "class_order": [
+    "so",
+    "sl",
+    "random",
+    "symmetric",
+    "mixture",
+    "perturbed_lie",
+    "near_lie"
+  ],
+  "sampled_pairs": 5000,
+  "standard_deviation_ddof": 0,
+  "thresholds": "retrospective",
+  "initial_basis_redrawn": [
+    "near_lie"
+  ]
+}
